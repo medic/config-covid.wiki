@@ -26,3 +26,4 @@ The demo user is a CHW conducting a patient screening following a potential COVI
 
 ## Resources
 * [Source Code](https://github.com/medic/config-cht-demo/tree/master/covid19-rdt)
+* [Partners in Health COVID-19 Full Response & Documentation](https://www.pih.org/pages/coronavirus-full-response)
