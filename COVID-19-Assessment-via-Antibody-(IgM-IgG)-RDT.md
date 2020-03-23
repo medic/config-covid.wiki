@@ -26,4 +26,6 @@ The demo user is a CHW conducting a patient screening following a potential COVI
 
 ## Resources
 * [Source Code](https://github.com/medic/config-cht-demo/tree/master/covid19-rdt)
+* [Community Health Toolkit COVID-19 Response](https://forum.communityhealthtoolkit.org/t/the-cht-and-the-covid-19-response/598)
+* [Medic Mobile's COVID-19 Response](https://medicmobile.org/blog/covid-19-and-medic-mobiles-response)
 * [Partners in Health COVID-19 Full Response & Documentation](https://www.pih.org/pages/coronavirus-full-response)
