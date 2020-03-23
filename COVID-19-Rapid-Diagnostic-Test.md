@@ -12,3 +12,6 @@ There are multiple types of tests available for COVID-19 and the CHT demo focuse
 
 ## Who should be tested?
 The demo user is a CHW conducting a patient screening following a potential COVID-19 exposure. The intention of this workflow is that it is flexible enough to be adapted to multiple users, including patient assessments in the community and CHW self-assessments. Ultimately, the goal of rapid testing is to have a coherent community response that best utilizes CHWs across the different phases of the pandemic to save lives and stay safe. Please see the table below for more details on who should be tested. 
+
+## Resources
+* [Source Code](https://github.com/medic/config-cht-demo/tree/master/covid19-rdt)
