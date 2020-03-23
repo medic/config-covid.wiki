@@ -1,3 +1,5 @@
+[![COVID 19 Assessment via Antibody (IgM IgG) RDT CHT Demo](https://img.youtube.com/vi/G3iqlMmt3eU/0.jpg)](https://www.youtube.com/watch?v=G3iqlMmt3eU)
+
 ## Introduction
 The purpose of this documentation is to outline a demo of an application for Community Health Workers or other providers administering rapid diagnostic tests (RDTs) for COVID-19. In the demo, a CHW uses the app for symptom screening, test preparation, test administration, patient education, and test reading. 
 
@@ -19,7 +21,6 @@ The demo user is a CHW conducting a patient screening following a potential COVI
 * Testing for inpatients and outpatients who meet the clinical case definition
 * Testing outreach for large gatherings
 * Testing for asymptomatic healthcare workers in high patient flow areas
-
 
 ## Resources
 * [Source Code](https://github.com/medic/config-cht-demo/tree/master/covid19-rdt)
