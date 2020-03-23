@@ -1,4 +1,4 @@
-[![COVID 19 Assessment via Antibody (IgM IgG) RDT CHT Demo](https://img.youtube.com/vi/G3iqlMmt3eU/3.jpg)](https://www.youtube.com/watch?v=G3iqlMmt3eU)
+[![COVID 19 Assessment via Antibody (IgM IgG) RDT CHT Demo](https://img.youtube.com/vi/G3iqlMmt3eU/0.jpg)](https://www.youtube.com/watch?v=G3iqlMmt3eU)
 
 [Video Recording of Demo](https://www.youtube.com/watch?v=G3iqlMmt3eU)
 
